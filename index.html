@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dota 2 - Легендарная MOBA</title>
+    <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand dota-logo" href="index.html">DOTA 2</a>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="heroes.html">Герои</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="tournaments.html">Турниры</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            <div class="hero-section text-center">
+                <div class="hero-content">
+                    <h1 class="display-4 gradient-text">DOTA 2</h1>
+                    <p class="lead">Эпическая битва легенд</p>
+                </div>
+            </div>
+
+            <div class="container mt-5">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="content-card">
+                            <img src="images/dota-main.jpg" class="img-fluid rounded float-end ms-4 mb-3" style="max-width: 400px;" alt="Dota 2">
+                            
+                            <h2 class="section-title">Что такое Dota 2?</h2>
+                            <p><strong>Dota 2</strong> — культовая многопользовательская онлайн-битва в жанре MOBA.</p>
+                            
+                            <h3>Основные особенности:</h3>
+                            <ul>
+                                <li>Бесплатная игра</li>
+                                <li>Более 120 уникальных героев</li>
+                                <li>4 типа атрибутов</li>
+                                <li>Профессиональная киберспортивная сцена</li>
+                            </ul>
+
+                            <table class="table table-dark table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Параметр</th>
+                                        <th>Значение</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Жанр</td>
+                                        <td>MOBA</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Разработчик</td>
+                                        <td>Valve Corporation</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Год выпуска</td>
+                                        <td>2013</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <div class="text-center mt-4">
+                                <button class="btn btn-date" onclick="showDate()">Текущая дата</button>
+                                <button class="btn btn-bg" onclick="changeBackground()">Сменить фон</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - Dota 2 Website - <a href="https://www.dota2.com" target="_blank">Официальный сайт</a>
+        </div>
+    </footer>
+
+    <script src="js/site.js"></script>
+</body>
+</html>
